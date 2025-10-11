@@ -9,7 +9,7 @@ I'm a **transportation engineer** leveraging data to optimize public transit sys
 
 I thrive on collaboration, translating complex insights into real-world solutions that improve commutes. Let's connect!
 
-📌 **[LinkedIn](https://www.linkedin.com/in/sethu-vinayagam-udhayasekar-622152184)** | 📧 **[Email](mailto:ce19d702@smail.iitm.ac.in)**
+**[LinkedIn](https://www.linkedin.com/in/sethu-vinayagam-udhayasekar-622152184)** | **[Email](mailto:ce19d702@smail.iitm.ac.in)**
 
 ---
 
@@ -28,27 +28,27 @@ I thrive on collaboration, translating complex insights into real-world solution
 
 ### **Doctor of Philosophy in Civil Engineering** (2019 - Present)  
 [Indian Institute of Technology Madras](https://www.iitm.ac.in), Chennai, India  
-📌 _Advisors_: [Dr. Bhargava Rama Chilukuri](https://civil.iitm.ac.in/faculty/bhargava), [Dr. Karthik K. Srinivasan](https://civil.iitm.ac.in/faculty/karthikks)  
-📌 _CGPA_: **10 / 10**  
-📌 _Coursework_:  
-✅ Public Transportation  
-✅ Urban Transportation Planning  
-✅ Transportation Systems Analysis  
-✅ Traffic Flow Theory  
-✅ Analytical Techniques in Transportation Engineering  
-✅ Fundamentals of Deep Learning  
+_Advisors_: [Dr. Bhargava Rama Chilukuri](https://civil.iitm.ac.in/faculty/bhargava), [Dr. Karthik K. Srinivasan](https://civil.iitm.ac.in/faculty/karthikks)  
+_CGPA_: **10 / 10**  
+_Coursework_:  
+- Public Transportation  
+- Urban Transportation Planning  
+- Transportation Systems Analysis  
+- Traffic Flow Theory  
+- Analytical Techniques in Transportation Engineering  
+- Fundamentals of Deep Learning  
 
 ### **Bachelor of Technology (Honours) in Civil Engineering** (2015 - 2019)  
 [National Institute of Technology Tiruchirappalli](https://www.nitt.edu), Trichy, India  
-📌 _Advisor_: [Dr. Bhargava Rama Chilukuri](https://civil.iitm.ac.in/faculty/bhargava)  
-📌 _CGPA_: **9.32 / 10**  
+_Advisor_: [Dr. Bhargava Rama Chilukuri](https://civil.iitm.ac.in/faculty/bhargava)  
+_CGPA_: **9.32 / 10**  
 
 ---
 
 ## Research Interests
 
 ### **Models and Algorithms for Real-time State Estimation and Optimization for a Bus Transit System**
-📌 **Goal**: Improve public transit **service quality** (accessibility, reliability, and crowding) using real-time **automatic vehicle location (AVL)** and **electronic ticketing machine (ETM) data**.
+**Goal**: Improve public transit **service quality** (accessibility, reliability, and crowding) using real-time **automatic vehicle location (AVL)** and **electronic ticketing machine (ETM) data**.
 
 ---
 
@@ -65,7 +65,7 @@ I thrive on collaboration, translating complex insights into real-world solution
 - **Raj, A.**, **U. S. Vinayagam**, and B. R. Chilukuri. (2024). *A Graphical Tool for Planning and Real-Time Operation of Freight Trains*. _Traffic and Granular Flow '22_, Springer Nature Singapore. [🔗 DOI](https://doi.org/10.1007/978-981-99-7976-9_49)
 
 ### **Intellectual Property Rights**
-- 📌 **Software for Personalized Transit Route Guidance System (PTRGS)**
+- **Software for Personalized Transit Route Guidance System (PTRGS)**
 - **Registered**: SW-17056/2023 (Filed: 15/06/2023, Granted: 08/08/2023)
 
 ---
