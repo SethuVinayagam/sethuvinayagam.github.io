@@ -55,14 +55,15 @@ _CGPA_: **9.32 / 10**
 ## Research Output
 
 ### **Journal Publications**
-- **Udhayasekar, S. V.**, K. K. Srinivasan, P. Kumar, and B. R. Chilukuri. (2024). *Label-Setting Algorithm for Multi-Destination K Simple Shortest Paths Problem and Application*. Algorithms, 17(8): 325. [🔗 DOI](https://doi.org/10.3390/a17080325)
+- **Udhayasekar, S. V.**, K. K. Srinivasan, and B. R. Chilukuri. 2026. *Revisiting transit accessibility: effect of stochasticity, real-time information, congestion, and network structure.* Journal of Engineering and Applied Science, 73(1): 35. [🔗 DOI](https://doi.org/10.1186/s44147-026-00887-x).
+- **Udhayasekar, S. V.**, K. K. Srinivasan, P. Kumar, and B. R. Chilukuri. 2024. *Label-Setting Algorithm for Multi-Destination K Simple Shortest Paths Problem and Application*. Algorithms, 17(8): 325. [🔗 DOI](https://doi.org/10.3390/a17080325).
 
 ### **Conference Presentations**
-- **Udhayasekar, S. V.**, K. K. Srinivasan, and B. R. Chilukuri. (2024). *Joint Forecast of Expected Travel Time and its Reliability for Real-time Transit Applications Based on Sporadic Data*. _Transit Data 2024_.
-- **Udhayasekar S. V.**, M. M. Manjalavil, G. A. Ramakrishnan, A. Devaraj, and K. K. Srinivasan. (2021). *Application of Deep Learning Models to Forecast Bus Transit Passenger Demand*. _CTRG-2021_.
+- **Udhayasekar, S. V.**, K. K. Srinivasan, and B. R. Chilukuri. 2024. *Joint Forecast of Expected Travel Time and its Reliability for Real-time Transit Applications Based on Sporadic Data*. _Transit Data 2024_.
+- **Udhayasekar S. V.**, M. M. Manjalavil, G. A. Ramakrishnan, A. Devaraj, and K. K. Srinivasan. 2021. *Application of Deep Learning Models to Forecast Bus Transit Passenger Demand*. _CTRG-2021_.
 
 ### **Book Chapters**
-- **Raj, A.**, **U. S. Vinayagam**, and B. R. Chilukuri. (2024). *A Graphical Tool for Planning and Real-Time Operation of Freight Trains*. _Traffic and Granular Flow '22_, Springer Nature Singapore. [🔗 DOI](https://doi.org/10.1007/978-981-99-7976-9_49)
+- **Raj, A.**, **U. S. Vinayagam**, and B. R. Chilukuri. 2024. *A Graphical Tool for Planning and Real-Time Operation of Freight Trains*. _Traffic and Granular Flow '22_, Springer Nature Singapore. [🔗 DOI](https://doi.org/10.1007/978-981-99-7976-9_49).
 
 ### **Intellectual Property Rights**
 - **Software for Personalized Transit Route Guidance System (PTRGS)**
