@@ -1,87 +1,106 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en-US' }}">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <title>{{ site.title }} | GitHub Pages</title>
-    {% seo title=false %}
-    
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            font-size: 18px;
-            background-color: #f9f9f9;
-            color: #333;
-            margin: 0;
-            padding: 0;
-        }
-        header {
-            text-align: center;
-            padding-top: 15px;
-            padding-bottom: 10px;
-        }
-        header h1 {
-            font-size: 32px;
-            margin-bottom: 5px;
-        }
-        header img {
-            max-width: 150px;
-            border-radius: 50%;
-            margin-top: 10px;
-        }
-        .contact-links a {
-            text-decoration: none;
-            font-weight: bold;
-            color: #0056b3;
-            margin: 5px;
-            display: inline-block;
-        }
-        section {
-            padding: 20px 0;
-        }
-        footer {
-            text-align: center;
-            padding: 20px 0;
-            font-size: 14px;
-            color: #666;
-        }
-        @media (max-width: 600px) {
-            .wrapper {
-                padding: 15px;
-            }
-            header h1 {
-                font-size: 28px;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description | strip }}">
+  <link rel="canonical" href="{{ site.url }}/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description | strip }}">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:image" content="{{ site.url }}/assets/img/profile_picture.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <div class="wrapper">
-        <header>
-            <h1><a href="{{ '/' | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-            {% if site.logo %}
-                <img src="{{ site.logo | relative_url }}" alt="Profile Picture">
-            {% endif %}
-            <p>
-                PhD student under the <a href="https://pmrf.in" target="_blank" rel="noopener noreferrer">Prime Minister's Research Fellowship</a> scheme in the <a href="https://civil.iitm.ac.in" target="_blank" rel="noopener noreferrer">Department of Civil Engineering</a> at <a href="https://www.iitm.ac.in" target="_blank" rel="noopener noreferrer">Indian Institute of Technology Madras</a>.
-            </p>
-            <div class="contact-links">
-                <a href="https://www.linkedin.com/in/sethu-vinayagam-udhayasekar-622152184" target="_blank">📌 LinkedIn</a>
-                <a href="mailto:ce19d702@smail.iitm.ac.in">📧 Email</a>
-            </div>
-        </header>
-        
-        <section>
-            {{ content }}
-        </section>
-
-        <footer>
-            <p><small>Hosted on GitHub Pages — Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
-        </footer>
+  <header class="intro">
+    <div>
+      <h1>{{ site.title }}</h1>
+      <p class="position">{{ page.position }}<br>{{ page.affiliation }}</p>
+      {{ content }}
+      <ul class="links">
+        <li><a href="mailto:{{ page.email }}">{{ page.email }}</a></li>
+        {% for link in page.links %}
+        <li><a href="{{ link.url | escape }}">{{ link.name }}</a></li>
+        {% endfor %}
+      </ul>
     </div>
+    <img src="/assets/img/profile_picture.jpg" width="400" height="500" alt="Portrait of {{ site.title }}">
+  </header>
+
+  <main>
+    <section>
+      <h2>Publications</h2>
+      <div>
+        {% for group in site.data.publications %}
+        <h3>{{ group.group }}</h3>
+        <ul>
+          {% for item in group.items %}
+          <li>
+            <a class="title" href="https://doi.org/{{ item.doi }}">{{ item.title }}</a>
+            <span class="meta">{{ item.authors | markdownify | remove: '<p>' | remove: '</p>' | strip | replace: '. ', '.&nbsp;' }}</span>
+            <span class="meta"><cite>{{ item.venue }}</cite>, {{ item.details }}</span>
+            {% if item.pdf %}<span class="meta"><a href="{{ item.pdf }}">Accepted manuscript (PDF)</a></span>{% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section>
+      <h2>Conference presentations</h2>
+      <ul>
+        {% for talk in site.data.talks %}
+        <li>
+          <span class="title">{{ talk.title }}</span>
+          {% if talk.with %}<span class="meta">With {{ talk.with | replace: '. ', '.&nbsp;' }}</span>{% endif %}
+          <span class="meta">{{ talk.event }}, {{ talk.date }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Software</h2>
+      <ul>
+        <li>
+          <span class="title">Personalized Transit Route Guidance System (PTRGS)</span>
+          <span class="meta">Copyright registered with the Copyright Office, Government of India, August 2023. Registration no. <span class="nowrap">SW-17056/2023</span></span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        {% for item in site.data.education %}
+        <li class="dated">
+          <span class="title">{{ item.degree }}</span>
+          <span class="date">{{ item.date }}</span>
+          <span class="meta">{{ item.school }}</span>
+          {% if item.note %}<span class="meta">{{ item.note }}</span>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Teaching</h2>
+      <div>
+        {% for group in site.data.teaching %}
+        <h3>{{ group.group }}</h3>
+        <ul class="compact">
+          {% for item in group.items %}
+          <li class="dated"><span>{{ item.course }}</span> <span class="date">{{ item.date }}</span></li>
+          {% endfor %}
+        </ul>
+        {% endfor %}
+      </div>
+    </section>
+  </main>
+
+  <footer>Last updated {{ site.time | date: "%B %Y" }}</footer>
 </body>
 </html>

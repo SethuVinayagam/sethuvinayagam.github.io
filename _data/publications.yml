@@ -1,0 +1,31 @@
+# Newest first within each group. Your own name is set in bold by the **...**.
+# To offer a free copy, put the accepted manuscript in assets/doc/ and add a line
+# such as   pdf: /assets/doc/trr-2026-accepted.pdf   to the item.
+
+- group: Journal articles
+  items:
+    - title: Joint State Estimation of Real-Time Transit Travel Time and Reliability Bounds
+      authors: "**S. V. Udhayasekar**, K. K. Srinivasan, B. R. Chilukuri"
+      venue: Transportation Research Record
+      details: published online October 2026
+      doi: 10.1177/03611981261493960
+
+    - title: "Revisiting transit accessibility: effect of stochasticity, real-time information, congestion, and network structure"
+      authors: "**S. V. Udhayasekar**, K. K. Srinivasan, B. R. Chilukuri"
+      venue: Journal of Engineering and Applied Science
+      details: 73(1), 35, 2026
+      doi: 10.1186/s44147-026-00887-x
+
+    - title: Label-Setting Algorithm for Multi-Destination K Simple Shortest Paths Problem and Application
+      authors: "**S. V. Udhayasekar**, K. K. Srinivasan, P. Kumar, B. R. Chilukuri"
+      venue: Algorithms
+      details: 17(8), 325, 2024
+      doi: 10.3390/a17080325
+
+- group: Book chapter
+  items:
+    - title: A Graphical Tool for Planning and Real-Time Operation of Freight Trains
+      authors: "A. Raj, **U. S. Vinayagam**, B. R. Chilukuri"
+      venue: Traffic and Granular Flow ’22
+      details: Springer, 399–406, 2024
+      doi: 10.1007/978-981-99-7976-9_49

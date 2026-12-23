@@ -1,0 +1,17 @@
+- group: Teaching assistant, IIT Madras
+  items:
+    - course: Computer Applications in Traffic and Highway Engineering
+      date: Jul–Nov 2023
+    - course: Transportation Network Analysis
+      date: Jan–May 2023
+    - course: Analytical Techniques in Transportation Engineering
+      date: Jul–Nov 2022
+
+- group: Teaching assistant, NPTEL online courses
+  items:
+    - course: Python for Data Science
+      date: Jul–Aug 2024
+    - course: Integrated Waste Management for a Smart City
+      date: Jul–Oct 2022
+    - course: Urban Transportation Systems Planning
+      date: Feb–Apr 2022
