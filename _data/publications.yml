@@ -1,6 +1,6 @@
 # Newest first within each group. Your own name is set in bold by the **...**.
 # To offer a free copy, put the accepted manuscript in assets/doc/ and add a line
-# such as   pdf: /assets/doc/trr-2026-accepted.pdf   to the item.
+# such as   pdf: /assets/doc/file-name.pdf   to the item.
 
 - group: Journal articles
   items:
@@ -9,6 +9,7 @@
       venue: Transportation Research Record
       details: published online October 2026
       doi: 10.1177/03611981261493960
+      pdf: /assets/doc/trr-2026-accepted-manuscript.pdf
 
     - title: "Revisiting transit accessibility: effect of stochasticity, real-time information, congestion, and network structure"
       authors: "**S. V. Udhayasekar**, K. K. Srinivasan, B. R. Chilukuri"

@@ -78,7 +78,7 @@
         {% for item in site.data.education %}
         <li class="dated">
           <span class="title">{{ item.degree }}</span>
-          <span class="date">{{ item.date }}</span>
+          {% if item.date %}<span class="date">{{ item.date }}</span>{% endif %}
           <span class="meta">{{ item.school }}</span>
           {% if item.note %}<span class="meta">{{ item.note }}</span>{% endif %}
         </li>

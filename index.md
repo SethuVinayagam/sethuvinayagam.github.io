@@ -14,6 +14,6 @@ links:
     url: /assets/doc/cv.pdf
 ---
 
-My PhD is in the [Department of Civil Engineering](https://civil.iitm.ac.in), where I was awarded the [Prime Minister's Research Fellowship](https://pmrf.in). My advisors are [Dr.&nbsp;Bhargava Rama Chilukuri](https://civil.iitm.ac.in/faculty/bhargava) and [Dr.&nbsp;Karthik K. Srinivasan](https://civil.iitm.ac.in/faculty/karthikks). I am completing the PhD while working in Japan.
+My PhD is in the [Department of Civil Engineering](https://civil.iitm.ac.in), where I was awarded the [Prime Minister's Research Fellowship](https://pmrf.in). My advisors are [Dr.&nbsp;Bhargava Rama Chilukuri](https://civil.iitm.ac.in/faculty/bhargava) and [Dr.&nbsp;Karthik K. Srinivasan](https://civil.iitm.ac.in/faculty/karthikks).
 
 I work on models and algorithms for bus transit. Using vehicle location and ticketing data, I estimate travel times, reliability and passenger demand in real time. I also study transit accessibility and shortest path methods for route guidance.
